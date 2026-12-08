@@ -1,73 +1,122 @@
-<h1 align="center">Hi, I'm Kamil Hayat 👋</h1>
-<p align="center">
-  <b>Frontend & Full Stack Developer at Cyberbizz Technologies (Noida, Onsite)</b><br>
-  <i>Passionate about building robust, scalable, and beautiful web applications. From crafting seamless user interfaces to architecting powerful backends, I love solving real-world problems with code.</i>
-</p>
+Hi, I'm Kamil Hayat 👋
 
----
+Full Stack Developer at U-Tourizmo (SuperJourneys) | New Delhi, India
+I build robust, scalable, and user-centric web applications. From polished React interfaces to Node.js backends and AI-powered features, I love solving real-world problems with clean, maintainable code.
 
-### 🚀 About Me
 
-- 👨‍💻 Currently working as a <b>Frontend & Full Stack Developer</b> at <b>Cyberbizz Technologies</b> (Noida, Onsite)
-- 🛠️ Tech Stack: <b>React</b>, <b>Next.js</b>, <b>Zustand</b>, <b>Tailwind CSS</b>, <b>Node.js</b>, and more!
-- 🌐 Experienced in building secure, production-ready apps with role-based authentication, admin dashboards, dynamic blogs, galleries, CRM features, and form management—using Next.js server actions, React Query, TinyMCE, and custom APIs.
-- 🛒 Latest Project: [BGLS](https://bespokegls.com/) – A modern Event organization Website
-- 🏥 Production Web App: [Thakral Hospital](https://thakralhospital.com) – Hospital website with authentication, admin dashboard, dynamic blogs, gallery, CRM, and integrated forms.
-- 💡 Always eager to learn new technologies and take on exciting challenges.
-- 👨‍🎓 <b>B.Tech</b> from Jamia Hamdard (2024)
-- 💻 Full Stack Developer Intern at <b>DevTown</b> (June 2023 – Oct 2023, Online)
 
----
+🚀 About Me
 
-### 🛠️ Skills & Technologies
 
-<p>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Next.js-000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/TailwindCSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="TailwindCSS" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Zustand-000?style=for-the-badge&logo=zustand&logoColor=white" alt="Zustand" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/React_Query-FF4154?style=for-the-badge&logo=react-query&logoColor=white" alt="React Query" />
-  <img src="https://img.shields.io/badge/TinyMCE-2867B2?style=for-the-badge&logo=tinymce&logoColor=white" alt="TinyMCE" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-</p>
 
----
 
-### 🌟 Featured Projects
 
-- 🛒 [BGLS](https://bespokegls.com/)  
-  <i>Event Organizing platform with modern UI, built with React, Next.js, and Tailwind.</i>
+👨‍💻 Currently a Full Stack Developer at U-Tourizmo SPL (since Oct 2026), working on SuperJourneys, an AI-powered travel planning platform
 
-- 🏥 [Thakral Hospital](https://thakralhospital.com)  
-  <i>Production-grade hospital website featuring authentication, admin dashboard, dynamic blog, gallery, CRM, and integrated forms.</i>
 
----
 
-### 📚 Education & Experience
+🤖 At SuperJourneys: conversational itinerary generation with OpenAI APIs + RAG, real-time streaming with Socket.IO, backend services with NestJS, and PostgreSQL with TypeORM
 
-- 👨‍💻 <b>Frontend & Full Stack Developer</b>, Cyberbizz Technologies (Noida, Onsite)  
-  <i>Building production web applications with React, Next.js, Node.js, Tailwind CSS, and more</i>
-- 💻 <b>Full Stack Developer Intern</b>, DevTown (June 2023 – Oct 2023, Online)
-- 👨‍🎓 <b>B.Tech</b>, Jamia Hamdard (2020–2024)
 
----
 
-### 🌐 Connect with Me
+🛠️ Core stack: React, Next.js, TypeScript, Node.js, Tailwind CSS, MongoDB, PostgreSQL
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/kamil-hayat/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="https://x.com/Kamilhayat19" target="_blank"><img src="https://img.shields.io/badge/X-1DA1F2?style=for-the-badge&logo=x&logoColor=white"/></a>
-  <a href="mailto:kamilhayat27@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="tel:9931191824" target="_blank"><img src="https://img.shields.io/badge/Phone-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/></a>
-  <a href="http://kamilhayat.info/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-000?style=for-the-badge&logo=vercel&logoColor=white"/></a>
-  <a href="https://leetcode.com/u/kamilhayat/" target="_blank"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/></a>
-</p>
 
----
 
-<p align="center">✨ Thanks for visiting my profile! Let's build something amazing together. ✨</p>
+🌐 Experienced in secure, production-ready apps: role-based access control, admin dashboards, CMS and LMS platforms, authentication, REST APIs, SEO and performance optimization
+
+
+
+🧑‍💼 Freelance Full Stack Developer since Jan 2025, owning the full lifecycle from requirements to deployment (VPS + PM2)
+
+
+
+🏢 Previously at Cyberbizz Technologies (Feb 2025 – Sep 2026), where I built 2 custom CMS platforms, an LMS, and 8+ client websites
+
+
+
+👨‍🎓 B.Tech in Computer Science from Jamia Hamdard (2020–2024)
+
+
+
+💡 Always eager to learn new technologies and take on challenging projects
+
+
+
+🛠️ Skills & Technologies
+
+
+
+
+
+🌟 Featured Projects
+
+
+
+
+
+🧭 SuperJourneys (U-Tourizmo)
+AI-powered travel planning platform with conversational itinerary generation, built with Next.js, NestJS, PostgreSQL, OpenAI and RAG.
+
+
+
+🏛️ Bespoke Global Legal Summit
+Event management platform with session scheduling, speaker management and delegate registration.
+
+
+
+🏥 Thakral Hospital
+Production hospital website with authentication, admin dashboard, dynamic blogs, gallery, CRM and integrated forms.
+
+
+
+🎓 Perfect Tutor
+Online tutoring marketplace connecting Canadian students with verified tutors.
+
+
+
+🛍️ Ekarthya · 🐸 Marching Frogs · 💆 Russian B2B Relaxation Spa
+Freelance client projects across e-commerce, corporate and service-based businesses.
+
+
+
+📚 Experience & Education
+
+
+
+
+
+👨‍💻 Full Stack Developer, U-Tourizmo SPL (Oct 2026 – Present, New Delhi)
+Building SuperJourneys, an AI-powered travel planning platform
+
+
+
+🧑‍💼 Freelance Full Stack Developer, Self-employed (Jan 2025 – Present)
+Delivering websites and web apps for clients across industries
+
+
+
+💻 Full Stack Developer, Cyberbizz Technologies (Feb 2025 – Sep 2026, Noida)
+Built CMS and LMS platforms with RBAC, delivered 8+ client websites, and reviewed code for 4+ developers
+
+
+
+💻 Full Stack Developer, DevTown (Jun 2023 – Oct 2023, Remote)
+
+
+
+🧪 Web Development Intern, Oasis Infobyte and InternPe (2023)
+
+
+
+👨‍🎓 B.Tech, Computer Science, Jamia Hamdard (2020–2024)
+
+
+
+🌐 Connect with Me
+
+
+
+
+
+✨ Thanks for visiting my profile! Let's build something amazing together. ✨
