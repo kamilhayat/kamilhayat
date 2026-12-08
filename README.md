@@ -108,7 +108,7 @@ Course-focused site for an IT training institute.<br/>
 <sub>Next.js, TypeScript, MongoDB</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://www.ekarthya.com/"><img src="https://www.ekarthya.com/banner.png" alt="Ekarthya" width="100%" /></a>
+<a href="https://www.ekarthya.com/"><img src="https://www.ekarthya.com/hero-05.png" alt="Ekarthya" width="100%" /></a>
 <br/>
 <b><a href="https://www.ekarthya.com/">Ekarthya</a></b><br/>
 E-commerce store for handmade bouquets, preserved florals and DIY craft kits.<br/>
