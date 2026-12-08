@@ -19,7 +19,7 @@
 
 <br/>
 
-## 👋 About
+## About
 
 I'm a **Full Stack Developer** who enjoys turning real-world problems into fast, clean, maintainable products. I work across the stack, from polished React interfaces to NestJS and Node.js backends, and I'm currently building **AI-powered travel planning** at U-Tourizmo.
 
@@ -27,26 +27,26 @@ I'm a **Full Stack Developer** who enjoys turning real-world problems into fast,
 <tr>
 <td width="50%" valign="top">
 
-### 🧭 Right now
+### Right now
 **Full Stack Developer** at **U-Tourizmo SPL**
 Working on [**SuperJourneys**](https://www.superjourneys.com/), an AI-powered travel planning platform.
 
-- 🤖 Conversational itineraries with **OpenAI + RAG**
-- ⚡ Real-time streaming with **Socket.IO**
-- 🧱 **NestJS** APIs, **PostgreSQL** + **TypeORM**
-- 🔍 SEO, performance and accessibility
+- Conversational itineraries with **OpenAI + RAG**
+- Real-time streaming with **Socket.IO**
+- **NestJS** APIs, **PostgreSQL** + **TypeORM**
+- SEO, performance and accessibility
 
 </td>
 <td width="50%" valign="top">
 
-### 🧑‍💼 Also
+### Also
 **Freelance Full Stack Developer** since Jan 2025, owning the full lifecycle: requirements, design, build, deploy (**VPS + PM2**).
 
 Previously at **Cyberbizz Technologies**, where I built:
 
-- 🧩 2 custom CMS platforms
-- 🎓 1 LMS with role-based access
-- 🌐 8+ client websites
+- 2 custom CMS platforms
+- 1 LMS with role-based access
+- 8+ client websites
 
 </td>
 </tr>
@@ -54,7 +54,7 @@ Previously at **Cyberbizz Technologies**, where I built:
 
 <br/>
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 <div align="center">
 
@@ -83,13 +83,13 @@ Previously at **Cyberbizz Technologies**, where I built:
 
 <br/>
 
-## 🌟 Featured Projects
+## Featured Projects
 
 <table>
 <tr>
 <td width="33%" valign="top">
 
-### 🧭 [SuperJourneys](https://www.superjourneys.com/)
+### [SuperJourneys](https://www.superjourneys.com/)
 AI-powered travel planning with conversational itinerary generation.
 
 `Next.js` `NestJS` `PostgreSQL` `OpenAI` `RAG`
@@ -97,7 +97,7 @@ AI-powered travel planning with conversational itinerary generation.
 </td>
 <td width="33%" valign="top">
 
-### 🏛️ [Bespoke GLS](https://www.bespokegls.com/)
+### [Bespoke GLS](https://www.bespokegls.com/)
 Event platform for global legal summits: sessions, speakers, delegate registration.
 
 `React` `TypeScript` `Node.js` `Better-Auth`
@@ -105,7 +105,7 @@ Event platform for global legal summits: sessions, speakers, delegate registrati
 </td>
 <td width="33%" valign="top">
 
-### 🏥 [Thakral Hospital](https://thakralhospital.com)
+### [Thakral Hospital](https://thakralhospital.com)
 Production hospital site with auth, admin dashboard, blogs, gallery, CRM and forms.
 
 `Next.js` `TypeScript` `Tailwind`
@@ -115,7 +115,7 @@ Production hospital site with auth, admin dashboard, blogs, gallery, CRM and for
 <tr>
 <td width="33%" valign="top">
 
-### 🎓 [Perfect Tutor](https://www.perfecttutor.ca/)
+### [Perfect Tutor](https://www.perfecttutor.ca/)
 Tutoring marketplace connecting Canadian students with verified tutors.
 
 `Next.js` `TypeScript` `Node.js`
@@ -123,7 +123,7 @@ Tutoring marketplace connecting Canadian students with verified tutors.
 </td>
 <td width="33%" valign="top">
 
-### 🧬 [Embryology Training](https://embryologytraining.org/)
+### [Embryology Training](https://embryologytraining.org/)
 Course and workshop platform for hands-on fertility lab training.
 
 `Next.js` `TypeScript` `Zustand`
@@ -131,7 +131,7 @@ Course and workshop platform for hands-on fertility lab training.
 </td>
 <td width="33%" valign="top">
 
-### 🛍️ More client work
+### More client work
 [Ekarthya](https://www.ekarthya.com/) · [Marching Frogs](https://www.marchingfrogs.com/) · [Russian B2B Relaxation Spa](https://russianb2brelaxationspa.com/)
 
 `E-commerce` `Corporate` `Services`
@@ -142,34 +142,21 @@ Course and workshop platform for hands-on fertility lab training.
 
 <br/>
 
-## 🧳 Experience
+## Experience
 
 | When | Role | Where |
 |:--|:--|:--|
 | **Oct 2026 – Now** | Full Stack Developer | **U-Tourizmo SPL** · New Delhi |
 | **Jan 2025 – Now** | Freelance Full Stack Developer | Self-employed · Delhi |
 | **Feb 2025 – Sep 2026** | Full Stack Developer | Cyberbizz Technologies · Noida |
-| **Jun – Oct 2023** | Full Stack Developer | DevTown · Remote |
-| **2023** | Web Development Intern | Oasis Infobyte · InternPe |
 
-🎓 **B.Tech, Computer Science**, Jamia Hamdard (2020–2024)
-
-<br/>
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=kamilhayat&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f172a" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kamilhayat&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f172a" alt="Top languages" />
-
-</div>
+**Education:** B.Tech, Computer Science, Jamia Hamdard (2020–2024)
 
 <br/>
 
 <div align="center">
 
-### 📫 Let's build something together
+### Let's build something together
 
 Open to interesting projects and collaborations.<br/>
 **[kamilhayat27@gmail.com](mailto:kamilhayat27@gmail.com)** · **[kamilhayat.info](http://kamilhayat.info/)**
