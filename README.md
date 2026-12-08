@@ -15,40 +15,46 @@ Based in New Delhi, India. Open to freelance projects.
 
 ## About
 
-I'm a Full Stack Developer who likes turning real-world problems into fast, clean and maintainable products. I work across the whole stack, from polished React interfaces to NestJS and Node.js backends, and I'm currently focused on AI-powered travel planning.
+I turn real-world problems into fast, thoughtful products. I work end to end—from polished React interfaces to reliable Node.js backends—and these days I'm bringing AI into the travel-planning experience.
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### Currently
-**Full Stack Developer, U-Tourizmo SPL**<br/>
-Oct 2026 to present
+<h3>✦ What I'm building</h3>
 
-Building [SuperJourneys](https://www.superjourneys.com/), an AI-powered travel planning platform:
+**Full Stack Developer · U-Tourizmo SPL**<br/>
+<sub>OCT 2026 — PRESENT</sub>
 
-- Conversational itineraries with OpenAI and RAG
-- Real-time streaming with Socket.IO
-- NestJS APIs on PostgreSQL and TypeORM
-- SEO, performance and accessibility
+Creating [SuperJourneys](https://www.superjourneys.com/), an AI-powered travel platform where people can plan trips through conversation.
+
+<br/>
+
+`OpenAI + RAG` &nbsp; `Socket.IO` &nbsp; `NestJS`<br/>
+`PostgreSQL` &nbsp; `SEO + performance`
 
 </td>
 <td width="50%" valign="top">
 
-### Before and alongside
+<h3>↗ How I got here</h3>
+
 **Freelance Full Stack Developer**<br/>
-Jan 2025 to present, requirements through deployment on VPS with PM2
+<sub>JAN 2025 — PRESENT</sub><br/>
+Taking projects from requirements to VPS deployment with PM2.
 
-**Full Stack Developer, Cyberbizz Technologies**<br/>
-Feb 2025 to Sep 2026
+<br/>
 
-- 2 custom CMS platforms
-- 1 LMS with role-based access
-- 8+ client websites delivered
+**Full Stack Developer · Cyberbizz Technologies**<br/>
+<sub>FEB 2025 — SEP 2026</sub><br/>
+Delivered **2 custom CMS platforms**, **1 role-based LMS**, and **8+ client websites**.
 
 </td>
 </tr>
 </table>
+
+<div align="center">
+<sub>PRODUCT THINKING&nbsp; · &nbsp;FULL-STACK EXECUTION&nbsp; · &nbsp;AI-POWERED EXPERIENCES</sub>
+</div>
 
 ## Tech Stack
 
