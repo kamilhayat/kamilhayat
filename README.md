@@ -1,21 +1,17 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:4f46e5&height=230&section=header&text=Kamil%20Hayat&fontSize=58&fontColor=ffffff&fontAlignY=36&desc=Full%20Stack%20Developer%20%7C%20React%20%C2%B7%20Next.js%20%C2%B7%20NestJS%20%C2%B7%20AI&descSize=18&descColor=c7d2fe&descAlignY=58" alt="Kamil Hayat, Full Stack Developer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:4f46e5&height=190&section=header&text=Kamil%20Hayat&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20React%20%C2%B7%20Next.js%20%C2%B7%20NestJS%20%C2%B7%20AI&descSize=18&descColor=c7d2fe&descAlignY=62" alt="Kamil Hayat, Full Stack Developer" />
 
 <div align="center">
 
 **Building AI-powered travel products at [U-Tourizmo (SuperJourneys)](https://www.superjourneys.com/)**<br/>
 Based in New Delhi, India. Open to freelance projects.
 
-<br/>
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-4f46e5?style=for-the-badge&logo=googlechrome&logoColor=white)](http://kamilhayat.info/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0f172a?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kamil-hayat/)
-[![Email](https://img.shields.io/badge/Email-0f172a?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kamilhayat27@gmail.com)
-[![X](https://img.shields.io/badge/X-0f172a?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Kamilhayat19)
-[![LeetCode](https://img.shields.io/badge/LeetCode-0f172a?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/kamilhayat/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-4f46e5?style=for-the-badge)](http://kamilhayat.info/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kamil-hayat/)
+[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kamilhayat27@gmail.com)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Kamilhayat19)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/kamilhayat/)
 
 </div>
-
-<br/>
 
 ## About
 
@@ -54,8 +50,6 @@ Feb 2025 to Sep 2026
 </tr>
 </table>
 
-<br/>
-
 ## Tech Stack
 
 <div align="center">
@@ -64,8 +58,6 @@ Feb 2025 to Sep 2026
 
 </div>
 
-<br/>
-
 | | |
 |:--|:--|
 | **Frontend** | React, Next.js, TypeScript, JavaScript, Tailwind CSS, shadcn/ui, Zustand, TanStack Query, Framer Motion |
@@ -73,8 +65,6 @@ Feb 2025 to Sep 2026
 | **Data** | PostgreSQL, MongoDB, TypeORM, Prisma |
 | **AI** | OpenAI APIs, retrieval-augmented generation (RAG) |
 | **Infra** | Git, GitHub, VPS, PM2, Nginx |
-
-<br/>
 
 ## Featured Projects
 
@@ -118,18 +108,16 @@ Course-focused site for an IT training institute.<br/>
 <sub>Next.js, TypeScript, MongoDB</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://russianb2brelaxationspa.com/"><img src="https://www.kamilhayat.info/_next/image?url=%2Fprojects%2Fb2b.png&w=640&q=75" alt="Russian B2B Relaxation Spa" width="100%" /></a>
+<a href="https://www.ekarthya.com/"><img src="https://www.ekarthya.com/banner.png" alt="Ekarthya" width="100%" /></a>
 <br/>
-<b><a href="https://russianb2brelaxationspa.com/">Russian B2B Relaxation Spa</a></b><br/>
-Service website focused on offerings, location and lead generation.<br/>
-<sub>Next.js, TypeScript, Tailwind</sub>
+<b><a href="https://www.ekarthya.com/">Ekarthya</a></b><br/>
+E-commerce store for handmade bouquets, preserved florals and DIY craft kits.<br/>
+<sub>Next.js, E-commerce</sub>
 </td>
 </tr>
 </table>
 
-Also: [Ekarthya](https://www.ekarthya.com/) and [Marching Frogs](https://www.marchingfrogs.com/).
-
-<br/>
+Also: [Marching Frogs](https://www.marchingfrogs.com/) and [Russian B2B Relaxation Spa](https://russianb2brelaxationspa.com/).
 
 ## Experience
 
@@ -141,8 +129,6 @@ Also: [Ekarthya](https://www.ekarthya.com/) and [Marching Frogs](https://www.mar
 
 **Education:** B.Tech, Computer Science, Jamia Hamdard (2020 - 2024)
 
-<br/>
-
 <div align="center">
 
 ### Let's work together
@@ -150,4 +136,4 @@ Have a project in mind? **[kamilhayat27@gmail.com](mailto:kamilhayat27@gmail.com
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:4f46e5,100:0f172a&height=110&section=footer" alt="" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:4f46e5,100:0f172a&height=90&section=footer" alt="" />
