@@ -76,28 +76,19 @@ Delivered **2 custom CMS platforms**, **1 role-based LMS**, and **8+ client webs
 
 <table>
 <tr>
-<td colspan="3" valign="top">
+<td width="33%" valign="top">
 <a href="https://www.superjourneys.com/"><img src="https://www.kamilhayat.com/projects/superjourneys-ai-travel-platform/desktop.webp" alt="SuperJourneys AI Travel Platform" width="100%" /></a>
 <br/>
 <b><a href="https://www.superjourneys.com/">SuperJourneys</a></b><br/>
 Hybrid AI travel planning platform combining conversational RAG intelligence, human-verified travel knowledge, and real-time group collaboration across 60+ countries.<br/>
 <sub>AI, RAG, Travel Planning, Real-time Collaboration</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
-<a href="https://www.perfecttutor.ca/"><img src="https://kamilhayat.com/_next/image?url=%2Fprojects%2Fpt-ca.png&w=640&q=75" alt="Perfect Tutor" width="100%" /></a>
+<a href="https://www.perfecttutor.ca/"><img src="https://www.kamilhayat.com/projects/perfect-tutor-online-marketplace/desktop.webp" alt="Perfect Tutor" width="100%" /></a>
 <br/>
 <b><a href="https://www.perfecttutor.ca/">Perfect Tutor</a></b><br/>
 Tutoring marketplace connecting Canadian students with verified tutors.<br/>
 <sub>Next.js, TypeScript, Tailwind, Node.js</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://www.thakralhospital.com/"><img src="https://kamilhayat.com/_next/image?url=%2Fprojects%2Fthakral-hospital.png&w=640&q=75" alt="Thakral Hospital" width="100%" /></a>
-<br/>
-<b><a href="https://www.thakralhospital.com/">Thakral Hospital</a></b><br/>
-Hospital site with auth, admin dashboard, blogs, gallery, CRM and forms.<br/>
-<sub>Next.js, TypeScript, Tailwind</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://bespokegls.com/"><img src="https://www.kamilhayat.com/projects/bespoke-global-litigation-summit-platform/desktop.webp" alt="Bespoke GLS" width="100%" /></a>
