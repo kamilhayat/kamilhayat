@@ -76,6 +76,15 @@ Delivered **2 custom CMS platforms**, **1 role-based LMS**, and **8+ client webs
 
 <table>
 <tr>
+<td colspan="3" valign="top">
+<a href="https://www.superjourneys.com/"><img src="https://www.kamilhayat.com/projects/superjourneys-ai-travel-platform/desktop.webp" alt="SuperJourneys AI Travel Platform" width="100%" /></a>
+<br/>
+<b><a href="https://www.superjourneys.com/">SuperJourneys</a></b><br/>
+Hybrid AI travel planning platform combining conversational RAG intelligence, human-verified travel knowledge, and real-time group collaboration across 60+ countries.<br/>
+<sub>AI, RAG, Travel Planning, Real-time Collaboration</sub>
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://www.perfecttutor.ca/"><img src="https://kamilhayat.com/_next/image?url=%2Fprojects%2Fpt-ca.png&w=640&q=75" alt="Perfect Tutor" width="100%" /></a>
 <br/>
@@ -91,7 +100,7 @@ Hospital site with auth, admin dashboard, blogs, gallery, CRM and forms.<br/>
 <sub>Next.js, TypeScript, Tailwind</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://bespokegls.com/"><img src="https://kamilhayat.com/_next/image?url=%2Fprojects%2Fbgls-01.png&w=640&q=75" alt="Bespoke GLS" width="100%" /></a>
+<a href="https://bespokegls.com/"><img src="https://www.kamilhayat.com/projects/bespoke-global-litigation-summit-platform/desktop.webp" alt="Bespoke GLS" width="100%" /></a>
 <br/>
 <b><a href="https://bespokegls.com/">Bespoke GLS</a></b><br/>
 Event platform for global legal summits: sessions, speakers, registration.<br/>
@@ -100,21 +109,21 @@ Event platform for global legal summits: sessions, speakers, registration.<br/>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://embryologytraining.org/"><img src="https://kamilhayat.com/_next/image?url=%2Fprojects%2Fseart.png&w=640&q=75" alt="Embryology Training" width="100%" /></a>
+<a href="https://www.kamilhayat.com/projects/sibioartis-clinical-embryology-institute/"><img src="https://www.kamilhayat.com/projects/sibioartis-clinical-embryology-institute/desktop.webp" alt="SI-BIOARTIS Clinical Embryology Institute" width="100%" /></a>
 <br/>
-<b><a href="https://embryologytraining.org/">Embryology Training</a></b><br/>
-Course and workshop platform for hands-on fertility lab training.<br/>
-<sub>Next.js, TypeScript, Zustand</sub>
+<b><a href="https://www.kamilhayat.com/projects/sibioartis-clinical-embryology-institute/">SI-BIOARTIS — Clinical Embryology Institute</a></b><br/>
+Full-stack web platform, custom publishing CMS, and fault-tolerant CRM admissions pipeline for SI-BIOARTIS (Udaipur), partnered with JRNRVU.<br/>
+<sub>Next.js 16, React 19, TypeScript, Tailwind CSS v4, MongoDB</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://www.cyberbizztraining.com/"><img src="https://kamilhayat.com/_next/image?url=%2Fprojects%2Fcyberbizz-training.png&w=640&q=75" alt="CyberBizz Training" width="100%" /></a>
+<a href="https://www.kamilhayat.com/projects/one-skin-clinic-dermatology-platform/"><img src="https://www.kamilhayat.com/projects/one-skin-clinic-dermatology-platform/desktop-about.webp" alt="One Skin Clinic By K" width="100%" /></a>
 <br/>
-<b><a href="https://www.cyberbizztraining.com/">CyberBizz Training</a></b><br/>
-Course-focused site for an IT training institute.<br/>
-<sub>Next.js, TypeScript, MongoDB</sub>
+<b><a href="https://www.kamilhayat.com/projects/one-skin-clinic-dermatology-platform/">One Skin Clinic By K</a></b><br/>
+High-converting, SEO-first platform for a dermatologist-led aesthetic clinic across Faridabad and Gurugram, unifying 63+ clinical treatment routes, a headless blog CMS, CRM-integrated funnels, and paid-ad landing pages.<br/>
+<sub>Next.js 16, SEO, Headless CMS, CRM</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://www.ekarthya.com/"><img src="https://www.ekarthya.com/hero-05.png" alt="Ekarthya" width="100%" /></a>
+<a href="https://www.ekarthya.com/"><img src="https://www.kamilhayat.com/projects/ekarthya-d2c-ecommerce-platform/desktop.webp" alt="Ekarthya" width="100%" /></a>
 <br/>
 <b><a href="https://www.ekarthya.com/">Ekarthya</a></b><br/>
 E-commerce store for handmade bouquets, preserved florals and DIY craft kits.<br/>
