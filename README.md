@@ -5,9 +5,9 @@
 **Building AI-powered travel products at [U-Tourizmo (SuperJourneys)](https://www.superjourneys.com/)**<br/>
 Based in New Delhi, India. Open to freelance projects.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-4f46e5?style=for-the-badge)](http://kamilhayat.info/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-4f46e5?style=for-the-badge)](https://kamilhayat.com/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kamil-hayat/)
-[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kamilhayat27@gmail.com)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contact@kamilhayat.com)
 [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Kamilhayat19)
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/kamilhayat/)
 
@@ -77,21 +77,21 @@ Delivered **2 custom CMS platforms**, **1 role-based LMS**, and **8+ client webs
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://www.perfecttutor.ca/"><img src="https://www.kamilhayat.info/_next/image?url=%2Fprojects%2Fpt-ca.png&w=640&q=75" alt="Perfect Tutor" width="100%" /></a>
+<a href="https://www.perfecttutor.ca/"><img src="https://kamilhayat.com/_next/image?url=%2Fprojects%2Fpt-ca.png&w=640&q=75" alt="Perfect Tutor" width="100%" /></a>
 <br/>
 <b><a href="https://www.perfecttutor.ca/">Perfect Tutor</a></b><br/>
 Tutoring marketplace connecting Canadian students with verified tutors.<br/>
 <sub>Next.js, TypeScript, Tailwind, Node.js</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://www.thakralhospital.com/"><img src="https://www.kamilhayat.info/_next/image?url=%2Fprojects%2Fthakral-hospital.png&w=640&q=75" alt="Thakral Hospital" width="100%" /></a>
+<a href="https://www.thakralhospital.com/"><img src="https://kamilhayat.com/_next/image?url=%2Fprojects%2Fthakral-hospital.png&w=640&q=75" alt="Thakral Hospital" width="100%" /></a>
 <br/>
 <b><a href="https://www.thakralhospital.com/">Thakral Hospital</a></b><br/>
 Hospital site with auth, admin dashboard, blogs, gallery, CRM and forms.<br/>
 <sub>Next.js, TypeScript, Tailwind</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://bespokegls.com/"><img src="https://www.kamilhayat.info/_next/image?url=%2Fprojects%2Fbgls-01.png&w=640&q=75" alt="Bespoke GLS" width="100%" /></a>
+<a href="https://bespokegls.com/"><img src="https://kamilhayat.com/_next/image?url=%2Fprojects%2Fbgls-01.png&w=640&q=75" alt="Bespoke GLS" width="100%" /></a>
 <br/>
 <b><a href="https://bespokegls.com/">Bespoke GLS</a></b><br/>
 Event platform for global legal summits: sessions, speakers, registration.<br/>
@@ -100,14 +100,14 @@ Event platform for global legal summits: sessions, speakers, registration.<br/>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://embryologytraining.org/"><img src="https://www.kamilhayat.info/_next/image?url=%2Fprojects%2Fseart.png&w=640&q=75" alt="Embryology Training" width="100%" /></a>
+<a href="https://embryologytraining.org/"><img src="https://kamilhayat.com/_next/image?url=%2Fprojects%2Fseart.png&w=640&q=75" alt="Embryology Training" width="100%" /></a>
 <br/>
 <b><a href="https://embryologytraining.org/">Embryology Training</a></b><br/>
 Course and workshop platform for hands-on fertility lab training.<br/>
 <sub>Next.js, TypeScript, Zustand</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://www.cyberbizztraining.com/"><img src="https://www.kamilhayat.info/_next/image?url=%2Fprojects%2Fcyberbizz-training.png&w=640&q=75" alt="CyberBizz Training" width="100%" /></a>
+<a href="https://www.cyberbizztraining.com/"><img src="https://kamilhayat.com/_next/image?url=%2Fprojects%2Fcyberbizz-training.png&w=640&q=75" alt="CyberBizz Training" width="100%" /></a>
 <br/>
 <b><a href="https://www.cyberbizztraining.com/">CyberBizz Training</a></b><br/>
 Course-focused site for an IT training institute.<br/>
@@ -138,7 +138,7 @@ Also: [Marching Frogs](https://www.marchingfrogs.com/) and [Russian B2B Relaxati
 <div align="center">
 
 ### Let's work together
-Have a project in mind? **[kamilhayat27@gmail.com](mailto:kamilhayat27@gmail.com)**
+Have a project in mind? **[contact@kamilhayat.com](mailto:contact@kamilhayat.com)**
 
 </div>
 
